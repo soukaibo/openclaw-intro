@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw - 能干活的AI智能体</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #fff;
+            line-height: 1.6;
+        }
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+        }
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero .lobster {
+            font-size: 6rem;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.5rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        .section {
+            margin-bottom: 60px;
+        }
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #ff6b35;
+            border-bottom: 2px solid #ff6b35;
+            padding-bottom: 10px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .feature-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255,107,53,0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.3);
+        }
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #ff6b35;
+        }
+        .feature-card p {
+            color: #ccc;
+            font-size: 0.95rem;
+        }
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .cta {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255,107,53,0.1);
+            border-radius: 20px;
+            margin-top: 60px;
+        }
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .cta p {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        .code-block {
+            background: #1a1a2e;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            margin: 20px 0;
+            font-family: monospace;
+            color: #a8ff60;
+        }
+        .highlight {
+            color: #ff6b35;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .lobster-img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            margin: 20px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="lobster">🦞</div>
+        <h1>OpenClaw</h1>
+        <p>让AI真正帮你干活 · The AI That Actually Does Things</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>🤖 OpenClaw 是什么？</h2>
+            <p style="font-size: 1.1rem; color: #ccc;">
+                OpenClaw是一款开源AI智能体（AI Agent），它不仅能"回答问题"，更能<strong>帮你执行操作</strong>。从聊天对话框走进操作系统，帮你完成文件管理、邮件收发、数据处理等复杂任务。
+            </p>
+            <img src="https://openclaw.ai/openclaw-logo.png" alt="OpenClaw" class="lobster-img" onerror="this.style.display='none'">
+        </div>
+
+        <div class="section">
+            <h2>💼 OpenClaw 能做什么？</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">💻</div>
+                    <h3>桌面自动化</h3>
+                    <p>自动操作电脑：点击按钮、输入文字、管理文件，就像有个隐形助手在帮你干活。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📧</div>
+                    <h3>邮件自动化</h3>
+                    <p>自动收发邮件、分类整理、智能回复，让邮件处理变得轻松简单。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>数据处理</h3>
+                    <p>自动整理Excel、分析数据、生成报表，告别繁琐的重复劳动。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💬</div>
+                    <h3>跨平台协作</h3>
+                    <p>通过微信、飞书、Slack等工具控制AI助手，随时随地指挥它工作。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔍</div>
+                    <h3>信息搜集</h3>
+                    <p>自动搜索网页、抓取内容、整理资讯，成为你的私人研究员。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎨</div>
+                    <h3>内容创作</h3>
+                    <p>辅助写作文案、生成图片提示词、制作视频脚本，创意工作更高效。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🛒</div>
+                    <h3>生活服务</h3>
+                    <p>点外卖、叫网约车、预约服务，用对话完成各种生活操作。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔐</div>
+                    <h3>企业应用</h3>
+                    <p>客服自动化、工作流编排、审批流程，帮你打造企业AI员工。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚡ 快速体验</h2>
+            <p>用自然语言告诉OpenClaw你想做什么：</p>
+            <div class="code-block">
+# 告诉它你想做什么
+"帮我订一杯咖啡"
+"把这份报告翻译成英文"
+"整理桌面的文件"
+"帮我查下明天天气"
+"给客户发个邮件"
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔧 安装（一句话带过）</h2>
+            <p>一行命令即可安装：</p>
+            <div class="code-block">
+npm install -g openclaw
+            </div>
+            <p style="color: #888; font-size: 0.9rem;">
+                * 安装简单，快速上手，更多教程请访问官方文档
+            </p>
+        </div>
+
+        <div class="cta">
+            <h2>🦞 开启你的"养虾"之旅</h2>
+            <p>让AI真正变成你的数字员工，帮你干活！</p>
+            <p style="color: #ff6b35; font-weight: bold;">
+                OpenClaw - The AI That Actually Does Things
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🦞 OpenClaw | 让AI帮你干活</p>
+        <p>Generated with ❤️ by OpenClaw</p>
+    </footer>
+</body>
+</html>
